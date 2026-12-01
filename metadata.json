@@ -1,0 +1,6 @@
+{
+  "name": "مِحْرَاب — إذاعة وتلاوات القرآن الكريم",
+  "description": "منصة لتجميع أصوات قراء القرآن الكريم مع بث مباشر وتلاوات متواصلة ٢٤ ساعة ودعم التشغيل في الخلفية وشاشة القفل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
